@@ -1,0 +1,34 @@
+{
+  "name": "أبو الخوارق — تطبيق المذاكرة الذكي",
+  "short_name": "أبو الخوارق",
+  "description": "تطبيق مذاكرة شخصي أوفلاين للموبايل: مواد، مصادر، فلاش كاردز SM-2، امتحانات، خزنة الأخطاء، ليلة الامتحان، فاينمان الصوتي، بومودورو وخطة المذاكرة.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "dir": "rtl",
+  "lang": "ar",
+  "background_color": "#000000",
+  "theme_color": "#000000",
+  "categories": ["education", "productivity"],
+  "icons": [
+    {
+      "src": "./icons/icon-96.png",
+      "sizes": "96x96",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
